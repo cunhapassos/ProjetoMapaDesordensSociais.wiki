@@ -1,2 +1,6 @@
-1. Para modelar o Banco de Dados do projeto usou-se a ferramenta MySQLWorkbench.
-2. Após realizar a modelagem do banco, gerou-se o MySQL SQL script por meio Workbench "File" > "Export" > "Forward Engineer SQL CREATE script..."
+1. Modelou-se o Banco de Dados por meio da ferramenta MySQLWorkbench.
+2. Gerou-se o MySQL script clicando no menu "File" > "Export" > "Forward Engineer SQL CREATE script..."
+3. Converteu-se o script MySQL para o script PostgreSQL compatível, por meio do script Python [https://code.google.com/p/mysql-workbench-to-postgres/](https://code.google.com/p/mysql-workbench-to-postgres/):
+```
+    ./exporter.py input.sql [output.sql]
+```
