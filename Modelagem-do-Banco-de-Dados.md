@@ -1,0 +1,2 @@
+1. Para modelar o Banco de Dados do projeto usou-se a ferramenta MySQLWorkbench.
+2. Após realizar a modelagem do banco, gerou-se o MySQL SQL script por meio Workbench "File" > "Export" > "Forward Engineer SQL CREATE script...".
