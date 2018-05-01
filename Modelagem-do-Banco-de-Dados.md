@@ -1,6 +1,12 @@
 1. Modelou-se o Banco de Dados por meio da ferramenta MySQLWorkbench.
-"/BANCO DE DADOS/BD_Mapa_da_desordem.png"
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/BD_Mapa_da_desordem.png)
 2. Gerou-se o MySQL script (mapadadesordemMy.sql) clicando no menu "File" > "Export" > "Forward Engineer SQL CREATE script..."
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.22.47.png)
+
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.23.36.png)
+
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.23.45.png)
+
 3. Converteu-se o script MySQL para o script PostgreSQL compatível, por meio do script Python [https://code.google.com/p/mysql-workbench-to-postgres](https://code.google.com/p/mysql-workbench-to-postgres):
 ```
     ./exporter.py mapadadesordemMy.sql mapadadesordemPg.sql --schema public
