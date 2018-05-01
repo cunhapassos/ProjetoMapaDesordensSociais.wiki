@@ -15,3 +15,8 @@
 ## Acrescentando PostGis ao Banco de Dados
 
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/POSTGIS.png)
+
+## Importando Script SQL
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2023.46.54.png)
+
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2023.49.34.png)
