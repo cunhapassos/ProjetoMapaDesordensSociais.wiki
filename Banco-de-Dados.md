@@ -1,4 +1,4 @@
-** Modelagem do Banco de Dados
+# Modelagem do Banco de Dados
 1. Modelou-se o Banco de Dados por meio da ferramenta MySQLWorkbench.
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/BD_Mapa_da_desordem.png)
 2. Gerou-se o MySQL script (mapadadesordemMy.sql) clicando no menu "File" > "Export" > "Forward Engineer SQL CREATE script..."
@@ -12,7 +12,7 @@
 ```
     ./exporter.py mapadadesordemMy.sql mapadadesordemPg.sql --schema public
 ```
-** Acrescentando PostGis ao Banco de Dados
+# Acrescentando PostGis ao Banco de Dados
 
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/POSTGIS.png)
 
