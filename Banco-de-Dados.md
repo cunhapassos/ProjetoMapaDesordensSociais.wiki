@@ -1,12 +1,12 @@
 ## Modelagem do Banco de Dados
 1. Modelou-se o Banco de Dados por meio da ferramenta **MySQLWorkbench**.
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/BD_Mapa_da_desordem.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/01%20MODELO.png)
 2. Gerou-se o MySQL script (mapadadesordemMy.sql) clicando no menu "File" > "Export" > "Forward Engineer SQL CREATE script..."
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.22.47.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/02%20EXPORTE%20SCRIPT.png)
 
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.23.36.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/03%20EXPORTE%20SCRIPT.png)
 
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.23.45.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/04%20EXPORTE%20SCRIPT.png)
 
 3. Converteu-se o script MySQL para o script PostgreSQL compatível, por meio do script **exporter.py**.  [Fonte: https://code.google.com/p/mysql-workbench-to-postgres ](https://code.google.com/p/mysql-workbench-to-postgres):
 ```
@@ -14,13 +14,16 @@
 ```
 ## Criando o Banco de Dados
 1. No **pgAdmin 4** criou-se o banco de dados chamado **projetoMDS**
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-05-01%20at%2010.45.54.png)
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-05-01%20at%2010.46.24.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/05%20CRIANDO%20BD.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/06%20CRIANDO%20BD.png)
 ## Acrescentando PostGis ao Banco de Dados
 
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/POSTGIS.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/07%20POSTGIS.png)
 
 ## Importando Script SQL
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2023.46.54.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/08%20IMPORTANDO%20SCRIPT.png)
 
-![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2023.49.34.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/09%20IMPORTANDO%20SCRIPT.png)
+![alt text]()
+![alt text]()
+![alt text]()
