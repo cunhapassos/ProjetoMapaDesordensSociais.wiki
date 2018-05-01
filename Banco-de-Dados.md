@@ -24,6 +24,6 @@
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/08%20IMPORTANDO%20SCRIPT.png)
 
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/09%20IMPORTANDO%20SCRIPT.png)
-![alt text]()
-![alt text]()
-![alt text]()
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/10%20IMPORTANDO%20SCRIPT.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/11%20IMPORTANDO%20SCRIPT.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/12%20IMPORTANDO%20SCRIPT.png)
