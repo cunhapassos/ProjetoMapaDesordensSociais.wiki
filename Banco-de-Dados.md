@@ -8,10 +8,14 @@
 
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-04-30%20at%2019.23.45.png)
 
-3. Converteu-se o script MySQL para o script PostgreSQL compatível, por meio do script Python exporter.py  [Fonte no GitHub](https://code.google.com/p/mysql-workbench-to-postgres):
+3. Converteu-se o script MySQL para o script PostgreSQL compatível, por meio do script exporter.py  ([Fonte no GitHub])(https://code.google.com/p/mysql-workbench-to-postgres):
 ```
     ./exporter.py mapadadesordemMy.sql mapadadesordemPg.sql --schema public
 ```
+## Criando o Banco de Dados
+1. No pgAdmin 4 criou-se o banco de dados chamado projetoMDS
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-05-01%20at%2010.45.54.png)
+![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/Screen%20Shot%202018-05-01%20at%2010.46.24.png)
 ## Acrescentando PostGis ao Banco de Dados
 
 ![alt text](https://github.com/cunhapassos/ProjetoMapaDesordensSociais/blob/master/BANCO%20DE%20DADOS/IMGS/POSTGIS.png)
